@@ -5,6 +5,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 
 import Navbar from "@/components/Navbar";
 import SocialSidebars from "@/components/SocialSidebars";
+import { SITE_URL } from "@/utils/site";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -17,7 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://dvskr.dev'),
+  metadataBase: new URL(SITE_URL),
   icons: {
     icon: '/favicon.png?v=2',
     shortcut: '/favicon.png?v=2',
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
   title: "Sathish Kumar | Data Engineer & Product Builder",
   description: "Portfolio of Sathish Kumar - Data Engineer by Day, Product Builder by Night. Building scalable data pipelines and AI-powered SaaS products.",
   keywords: ["Data Engineer", "Product Builder", "Portfolio", "Next.js", "React", "Python", "AWS", "Azure", "Data Engineering", "SaaS", "AI", "PySpark", "Snowflake"],
-  authors: [{ name: "Sathish Kumar", url: "https://dvskr.dev" }],
+  authors: [{ name: "Sathish Kumar", url: SITE_URL }],
   creator: "Sathish Kumar",
   publisher: "Sathish Kumar",
   robots: {
@@ -41,13 +42,13 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: 'https://dvskr.dev',
+    canonical: SITE_URL,
   },
   openGraph: {
     type: "profile",
     title: "Sathish Kumar | Data Engineer & Product Builder",
     description: "Data Engineer by Day, Product Builder by Night. Building scalable data pipelines and AI-powered SaaS products.",
-    url: "https://dvskr.dev",
+    url: SITE_URL,
     siteName: "Sathish Kumar Portfolio",
     locale: "en_US",
     images: [
@@ -73,8 +74,8 @@ const jsonLd = {
   "@type": "Person",
   name: "Sathish Kumar",
   alternateName: "dvskr",
-  url: "https://dvskr.dev",
-  image: "https://dvskr.dev/profile.png",
+  url: SITE_URL,
+  image: `${SITE_URL}/profile.png`,
   jobTitle: "Data Engineer & Product Builder",
   description: "Data Engineer by Day, Product Builder by Night. Building scalable data pipelines handling 1TB+ daily data and AI-powered SaaS products.",
   knowsAbout: [

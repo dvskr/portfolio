@@ -1,12 +1,12 @@
 import { MetadataRoute } from 'next'
+import { SITE_URL } from '@/utils/site'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://dvskr.dev'
     const currentDate = new Date()
 
     return [
         {
-            url: baseUrl,
+            url: `${SITE_URL}/`,
             lastModified: currentDate,
             changeFrequency: 'weekly',
             priority: 1.0,
